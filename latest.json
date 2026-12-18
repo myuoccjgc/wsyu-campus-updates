@@ -1,8 +1,1 @@
-{
-  "version": "0.1.1",
-  "buildNumber": 2,
-  "apkUrl": "https://github.com/myuoccjgc/wsyu-campus-updates/releases/download/v0.1.1/app-release.apk",
-  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-  "releaseNotes": "Update channel initialized. A signed-off release will replace this placeholder checksum.",
-  "forceUpdate": false
-}
+{"version":"0.1.1","buildNumber":2,"apkUrl":"https://github.com/myuoccjgc/wsyu-campus-updates/releases/download/v0.1.1/app-release.apk","sha256":"28c4651c7842be1d0dbff772b72cca9e80c17e770519466ae900503843d3d087","releaseNotes":"WSYU Campus 0.1.1 更新","forceUpdate":false}
