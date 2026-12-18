@@ -2,6 +2,7 @@
   "version": "0.1.1",
   "buildNumber": 2,
   "apkUrl": "https://github.com/myuoccjgc/wsyu-campus-updates/releases/download/v0.1.1/app-release.apk",
-  "releaseNotes": "WSYU Campus Android update channel initialized.",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "releaseNotes": "Update channel initialized. A signed-off release will replace this placeholder checksum.",
   "forceUpdate": false
 }
